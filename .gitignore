@@ -1,0 +1,38 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments and local package caches
+.venv/
+venv/
+env/
+ENV/
+.conda-env/
+.conda-pkgs/
+
+# Jupyter / IDE files
+.ipynb_checkpoints/
+.idea/
+.vscode/
+
+# Generated reports and temporary conversion files
+reports/*
+!reports/.gitkeep
+_ort_tmp/
+*.onnx.tmp
+*.ort.tmp
+
+# Local logs
+*.log
+
